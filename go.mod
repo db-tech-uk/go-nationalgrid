@@ -6,7 +6,7 @@ require (
 	github.com/db-tech-uk/go-geos-draw v1.0.3
 	github.com/db-tech-uk/go-text v1.1.2
 	github.com/llgcode/draw2d v0.0.0-20260422081035-c4331ac66734
-	github.com/twpayne/go-geos v0.23.0
+	github.com/twpayne/go-geos v0.24.0
 	github.com/wroge/wgs84 v1.1.7
 )
 
